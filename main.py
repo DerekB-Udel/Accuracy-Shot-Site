@@ -1132,10 +1132,12 @@ set_site_information(
     author="Derek Bellin",
     description="Predicts whether a basketball shot goes in using physics.",
     sources=["https://en.wikipedia.org/wiki/Projectile_motion",
-             "Improving Website Visuals LLM.pdf"],
+             "https://github.com/DerekB-Udel/Accuracy-Shot-Site/blob/main/LLM%20Documentation%20(2).pdf",
+             "https://github.com/DerekB-Udel/Accuracy-Shot-Site/blob/main/Improving%20Website%20Visuals%20LLM.pdf"],
     planning=["Copy of CS1 Final Project 1_ Design.pdf",
               "Copy of CS1 Final Project 0_ Pick a Problem.pdf",
-              "CS1 Final Project 4_ Update.pdf"],
+              "https://github.com/DerekB-Udel/Accuracy-Shot-Site/blob/main/Derek%20Bellin%20CS1%20Final%20Project%203_%20Feedback%20(4).pdf",
+             "https://github.com/DerekB-Udel/Accuracy-Shot-Site/blob/main/CS1%20Final%20Project%204_%20Update%20(1).pdf"],
     links=["https://derekb-udel.github.io/Accuracy-Shot-Site/"],
 )
 start_server(new_state())
