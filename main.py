@@ -1137,6 +1137,5 @@ set_site_information(
               "Copy of CS1 Final Project 0_ Pick a Problem.pdf",
               "CS1 Final Project 4_ Update.pdf"],
     links=["https://derekb-udel.github.io/Accuracy-Shot-Site/"],
-    README-Video[]
 )
 start_server(new_state())
