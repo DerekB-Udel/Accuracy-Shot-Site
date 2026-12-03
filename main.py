@@ -1137,8 +1137,8 @@ set_site_information(
     planning=["Copy of CS1 Final Project 1_ Design.pdf",
               "Copy of CS1 Final Project 0_ Pick a Problem.pdf",
               "https://github.com/DerekB-Udel/Accuracy-Shot-Site/blob/main/Derek%20Bellin%20CS1%20Final%20Project%203_%20Feedback%20(4).pdf",
-             "https://github.com/DerekB-Udel/Accuracy-Shot-Site/blob/main/CS1%20Final%20Project%204_%20Update%20(1).pdf"],
-    links=["https://derekb-udel.github.io/Accuracy-Shot-Site/"],
-    README=["https://drive.google.com/file/d/1Av55VCOCK1PjV7c5w3_hBWHInZXuJW5q/view?usp=drive_link"],
+              "https://github.com/DerekB-Udel/Accuracy-Shot-Site/blob/main/CS1%20Final%20Project%204_%20Update%20(1).pdf"],
+    links=["https://derekb-udel.github.io/Accuracy-Shot-Site/",
+           "https://drive.google.com/file/d/1Av55VCOCK1PjV7c5w3_hBWHInZXuJW5q/view?usp=drive_link"],
 )
-start_server(new_state())
+start_server(new_state())  
